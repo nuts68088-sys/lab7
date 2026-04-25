@@ -1,0 +1,397 @@
+/* ===== RESET & BASE ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #FFA726;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+/* ===== PAGE CONTAINER ===== */
+.page {
+  background-color: #F5F0E8;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 1460px;
+  padding: 0 48px 64px;
+  overflow: hidden;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+}
+
+/* ===== HEADER ===== */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 0;
+  gap: 16px;
+}
+
+/* Logo */
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.header__logo-icon {
+  font-size: 28px;
+}
+
+.header__logo-text {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+/* Nav */
+.header__nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.header__nav-list {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+.header__nav-link {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.2s;
+}
+
+.header__nav-link:hover {
+  color: #FFA726;
+}
+
+.header__nav-item--active .header__nav-link {
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+/* Actions */
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.header__search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  color: #444;
+  font-size: 15px;
+}
+
+.header__search-icon {
+  font-size: 16px;
+}
+
+.header__cart {
+  position: relative;
+  background: #FFF0F5;
+  border: none;
+  border-radius: 10px;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.header__cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #E91E63;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== HERO ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  min-height: 680px;
+}
+
+/* Hero Content */
+.hero__content {
+  flex: 0 0 auto;
+  max-width: 520px;
+}
+
+.hero__title {
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+}
+
+.hero__title-accent {
+  color: #FFA726;
+}
+
+.hero__subtitle {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* Buttons */
+.hero__buttons {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 48px;
+}
+
+.hero__btn {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  border-radius: 50px;
+  transition: all 0.2s;
+}
+
+.hero__btn--primary {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 16px 36px;
+}
+
+.hero__btn--primary:hover {
+  background: #333;
+  transform: translateY(-1px);
+}
+
+.hero__btn--secondary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #1a1a1a;
+}
+
+.hero__btn--secondary:hover {
+  color: #FFA726;
+}
+
+.hero__btn-play {
+  width: 46px;
+  height: 46px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+  padding-left: 3px;
+}
+
+/* Rating */
+.hero__rating {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hero__stars {
+  display: flex;
+  gap: 4px;
+}
+
+.hero__star {
+  color: #FFB800;
+  font-size: 26px;
+}
+
+.hero__rating-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.hero__rating-avatars {
+  display: flex;
+  align-items: center;
+}
+
+.hero__avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #555;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  border: 2px solid #F5F0E8;
+  margin-left: -8px;
+}
+
+.hero__avatar:first-child {
+  margin-left: 0;
+}
+
+.hero__avatar--last {
+  background: #222;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hero__rating-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #1a1a1a;
+}
+
+.hero__rating-sub {
+  font-size: 13px;
+  color: #888;
+}
+
+/* ===== FOOD IMAGE ===== */
+.hero__image {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__img {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ===== BREAKPOINT 1100px ===== */
+@media (max-width: 1100px) {
+  .page {
+    padding: 0 32px 48px;
+  }
+
+  .hero {
+    gap: 24px;
+    min-height: auto;
+  }
+
+  .hero__title {
+    font-size: 54px;
+  }
+
+  .hero__content {
+    max-width: 420px;
+  }
+
+  .hero__img {
+    max-width: 420px;
+  }
+
+  .header__nav-list {
+    gap: 24px;
+  }
+}
+
+/* ===== BREAKPOINT 600px ===== */
+@media (max-width: 600px) {
+  body {
+    padding: 0;
+    align-items: flex-start;
+  }
+
+  .page {
+    border-radius: 0;
+    padding: 0 20px 40px;
+  }
+
+  /* Header collapses */
+  .header {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px 0;
+  }
+
+  .header__nav {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .header__nav-list {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .header__nav-link {
+    font-size: 14px;
+  }
+
+  /* Search text hidden on small screens */
+  .header__search-text {
+    display: none;
+  }
+
+  /* Hero stacks vertically */
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  .hero__content {
+    max-width: 100%;
+  }
+
+  .hero__title {
+    font-size: 40px;
+  }
+
+  .hero__subtitle {
+    font-size: 14px;
+  }
+
+  .hero__buttons {
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .hero__img {
+    max-width: 100%;
+  }
+}
